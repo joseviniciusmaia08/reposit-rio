@@ -1,0 +1,91 @@
+.casa{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.casa a {
+    text-decoration: none;
+    color: #1d1d1dad;
+    transition: color .3s ease;
+}
+
+.casa a:hover{
+    color: #1d1d1d;
+}
+
+h2{
+    display: flex;
+    justify-content: center;
+}
+
+h4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-indent: 20px;
+
+}
+
+.espaco{
+    margin-top: 240px;
+}
+
+hr{
+    border: 1px solid #a8a8a8;
+    width: 120px;
+}
+
+/**/
+footer{
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    left: 0;
+}
+#footer_items{
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 8% 24px 8%;
+    align-items: center;
+    
+}
+
+#copyright{
+    color: #1d1d1d;   
+    font-weight: 500;
+    z-index: 2;
+}
+
+.onda{
+    position: relative;
+    top: 68px;
+}
+
+.social-media-buttons{
+    z-index: 1;
+}
+
+.social-media-buttons{
+     display: flex;
+    gap: 18px;
+}
+
+.social-media-buttons a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 40px;
+    background-color: #fff;
+    font-size: 1.25rem;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #1d1d1d;
+    box-shadow: 0px 0px 12px 4px rgba(0, 0, 0, 0.1);
+    transition: box-shadow .3s ease;
+}
+
+.social-media-buttons a:hover {
+    box-shadow: 0px 0px 12px 8px rgba(0, 0, 0, 0.1);
+}

@@ -1,0 +1,70 @@
+@import url(header.css);
+@import url(home.css);
+@import url(menu.css);
+@import url(testimonials.css);
+@import url(footer.css);
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: #fff9ea;
+}
+
+section{
+    padding: 28px 8%;
+}
+
+
+
+.btn-default {
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #A3BDEC;
+    border-radius: 12px;
+    padding: 10px 14px;
+    font-weight: 600;
+    box-shadow: 0px 0px 10px 2px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: background-color .3s ease;
+    transition: color .3s ease;
+    color: #1d1d1d;
+    text-decoration: none;
+}
+
+.btn-default:hover {
+    background-color: #8CA2CA;
+    color: white;
+}
+
+.section-title{
+    color: #A3BDEC;
+    font-size: 1.563rem;
+}
+
+.sectio-subtitle{
+    font-size: 2.1875rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
